@@ -4,7 +4,7 @@ using Robust.Shared.Console;
 using Content.Shared.Administration;
 using static Robust.Client.Input.Keyboard;
 
-namespace Content.Client.Commands
+namespace Content.Client._KB.Commands
 {
 
     [AnyCommand]
