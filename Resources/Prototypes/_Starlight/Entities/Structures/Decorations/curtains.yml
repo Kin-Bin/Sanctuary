@@ -8,6 +8,7 @@
   - type: Sprite
     snapCardinals: true
     sprite: _Starlight/Structures/Furniture/blinds.rsi
+    snapcardinals: false
     layers:
     - state: closed
       map: ["enum.DoorVisualLayers.Base"]
