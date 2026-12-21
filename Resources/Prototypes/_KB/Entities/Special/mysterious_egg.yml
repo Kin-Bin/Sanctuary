@@ -1,0 +1,30 @@
+- type: entity
+  id: MysteriousEgg
+  name: mysterious egg
+  suffix: Gold
+  description: This strange glossy black egg radiates comfort with a golden inner light.
+  components:
+  - type: Sprite
+    sprite: _KB/Objects/Special/mysterious_egg.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: egg_base
+    - state: egg_glow_gold
+      shader: unshaded
+  - type: SpriteFade
+  - type: Transform
+    noRot: true
+  - type: InteractionOutline
+  - type: Pullable
+  - type: Physics
+    bodyType: Dynamic
+  - type: Clickable
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.1
+        density: 190
+        mask:
+        - HighImpassable

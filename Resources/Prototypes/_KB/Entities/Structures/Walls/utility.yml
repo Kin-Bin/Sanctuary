@@ -1,0 +1,17 @@
+- type: entity
+  parent: Window
+  id: InvisibleWall
+  name: unseen force.
+  description: You feel like you shouldn't try walking here.
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    sprite: _KB/Structures/Windows/shadekin.rsi
+  - type: IconSmooth
+    key: woods
+    base: shadekin
+  - type: Stealth
+    minVisibility: -1
+    maxVisibility: -1
+    lastVisibility: -1
+    shimmerfrequency: -1

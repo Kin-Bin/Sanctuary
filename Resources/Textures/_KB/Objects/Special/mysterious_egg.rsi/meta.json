@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Sprites by Chrysopoeia.",
+    "size": {
+        "x": 16,
+        "y": 16
+    },
+    "states": [
+        {
+            "name": "egg_base"
+        },
+        {
+            "name": "egg_glow_gold"
+        }
+    ]
+}
