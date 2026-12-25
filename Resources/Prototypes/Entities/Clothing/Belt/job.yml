@@ -313,10 +313,12 @@
         - Vial # SpL
         - PatchPack # SpL
         - AutoMender # SpL
+        - BrigmedicBeltEquip # SpL
       components:
         - Injector
         - Pill
         - HandLabeler #Starlight end
+        - Defibrillator # SpL
 
 - type: entity
   parent: ClothingBeltStorageBase
@@ -490,6 +492,7 @@
       - DoorRemote
       - Whistle
       - BalloonPopper
+      - EnergySword # SpL
   - type: ItemMapper
     sprite: *BeltOverlay
     mapLayers:
@@ -505,4 +508,8 @@
         whitelist:
           components:
           - SmokeOnTrigger
+      spray: # SpL
+        whitelist:
+          tags:
+            - PepperSpray # SpL
   - type: Appearance

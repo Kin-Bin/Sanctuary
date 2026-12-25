@@ -26,8 +26,6 @@ using System.Linq;
 using Content.Shared.Atmos.EntitySystems;
 using Content.Shared.Atmos.Components;
 using Content.Shared._Starlight.Atmos.EntitySystems;
-using Content.Shared.Hands.Components;
-using System.Numerics;
 using Content.Shared.Verbs;
 using Robust.Shared.Utility;
 using Content.Shared.NodeContainer;
@@ -649,6 +647,18 @@ public sealed class RCDSystem : EntitySystem
         {
             if (isWindow && HasComp<SharedCanBuildWindowOnTopComponent>(ent))
                 continue;
+
+            // SpL
+            if (prototype.Category == "Airlocks")
+            {
+                string? entP = _entityManager.GetComponent<MetaDataComponent>(ent).EntityPrototype?.ID;
+                if (prototype.Prototype is "Airlock" or "AirlockGlass" && entP is "Firelock" or "FirelockGlass")
+                    continue;
+                else if (prototype.Prototype is "Firelock" && entP is "Airlock" or "AirlockGlass")
+                    continue;
+            }
+            // SpL
+
             // Starlight Start: RPLD
             if (isPlumbingMachinePlacement && Transform(ent).Anchored && HasComp<PlumbingConnectorAppearanceComponent>(ent))
             {

@@ -45979,7 +45979,7 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 28.5,12.5
       parent: 2
-- proto: CompuerShuttleSalvage
+- proto: ComputerShuttleSalvage
   entities:
   - uid: 6221
     components:
@@ -113621,14 +113621,6 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -18.488976,65.39923
-      parent: 2
-- proto: WeaponPistolStechkin
-  entities:
-  - uid: 16631
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -60.459454,64.660324
       parent: 2
 - proto: WeaponTurretSyndicateBroken
   entities:

@@ -40,9 +40,9 @@ public sealed class SolutionPurgeSystem : EntitySystem
 
             if (_solutionContainer.TryGetSolution((uid, manager), purge.Solution, out var solution))
             {
-                _solutionContainer.SplitSolutionWithout(solution.Value,
+                _solutionContainer.SplitSolutionWithout((uid, solution),
                     purge.Quantity,
-                    purge.Preserve.Select(proto => proto.Id).ToArray());
+                    purge.Preserve.ToArray());
             }
         }
     }

@@ -4,6 +4,12 @@
   name: Urist McRobot
   abstract: true
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # silicons don't have noses
+    - id: Boop
+      interactString: booping-borg-success
+      messagePerceivedByOthers: booping-borg-success-others
+      emoteMessage: booping-borg-emote # SL/SpL end
   - type: LanguageKnowledge
     speaks:
     - GalacticCommon
@@ -90,7 +96,12 @@
       - Shock
       - Cold
       - Caustic
+      - Poison # SpL
       - Radiation
+      - Cellular # SpL
+      - Holy # SpL
+      - Shadow # SpL
+      - Mortal # SpL
     locPrefix: silicon
   - type: DamagedSiliconAccent
     damageAtMaxCorruption: 150 # This should be the same value as MobThresholds - Critical. # SpL- IPCs become incomprehensible very quickly. This should help that a little
@@ -126,8 +137,10 @@
     soundHit:
       collection: MetalThud
     damage:
-      groups:
-        Brute: 6
+      types:
+        Piercing: 2 # SpL
+        Blunt: 2 # SpL
+        Slash: 2 # SpL
   - type: PassiveDamage # Need it here to disable it.
     allowedStates:
     - Alive
@@ -285,14 +298,16 @@
         maxDistance: 5
       path: /Audio/_FarHorizons/Effects/Alerts/healthpanel-alert.ogg
     damagedThreshold:
-      min: 85
+      min: 100 # SpL- modified
   - type: Repairable # So welder is just a special little snowflake in the code. I tried making healing with welder work through ConditionalHealing component, but it would require too many changes in too many places. So we will keep on the trend and have brute healing defined here. /shrug
     doAfterDelay: 2 # A bit slower than conventional topicals, but heals for more.
     allowSelfRepair: true
     fuelCost: 10
     damage:
-      groups:
-        Brute: -30 # 10 for each type
+      types:
+        Blunt: -30 # SpL
+        Slash: -30 # SpL
+        Piercing: -30 # SpL
   - type: HumanoidEMPComposite # HumanoidEMPComposite is used to gather EMP effects from HumanoidEMPCompositeElement components on all limbs and organs. These effects added in addition to effects in HumanoidEMP and won't work without it
   - type: HumanoidEMP # HumanoidEMP is needed to receive EMP effects, it may carry its own innate effects, but doesn't have to
     effectCooldown: 2

@@ -28,7 +28,7 @@
   - HoPBackpack
   - HoPOuterClothing
   - HoPShoes # 🌟Starlight🌟
-  - HoPEyewear # SpL
+  - CaptainEyewear # SpL
   - Survival
   - Trinkets
   - Scarves # Starlight
@@ -346,9 +346,9 @@
   groups:
   - GroupTankHarness
   - ChiefEngineerHead
+  - ChiefEngineerNeck
   - ChiefEngineerJumpsuit
   - StationEngineerBackpack
-  - ChiefEngineerNeck
   - ChiefEngineerOuterClothing
   - ChiefEngineerShoes
   - SurvivalExtended
@@ -582,14 +582,15 @@
   groups:
   - GroupTankHarness
   - ChiefMedicalOfficerHead
+  - ChiefMedicalOfficerNeck
+  - ChiefMedicalOfficerEyewear # SpL
   - MedicalMask
   - ChiefMedicalOfficerJumpsuit
   - MedicalGloves
   - MedicalBackpack
   - ChiefMedicalOfficerOuterClothing
-  - ChiefMedicalOfficerNeck
   - ChiefMedicalOfficerShoes
-  - MedicalEyewear
+  # - MedicalEyewear # SpL
   - SurvivalMedical
   - Trinkets
   - Scarves # Starlight

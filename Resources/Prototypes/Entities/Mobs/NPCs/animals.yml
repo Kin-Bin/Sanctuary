@@ -212,6 +212,12 @@
   id: MobChicken
   description: Comes before an egg, and IS a dinosaur!
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # birds don't have noses
+      - id: Boop
+        interactString: booping-beak-success
+        messagePerceivedByOthers: booping-beak-success-others
+        emoteMessage: booping-beak-emote # SL/SpL end
   # Starlight START
   - type: LanguageKnowledge
     speaks:
@@ -382,6 +388,12 @@
   id: MobCockroach
   description: This station is just crawling with bugs.
   components:
+  - type: SocialInteractionReceiver # SpL start
+    interactionOverrides: # roaches don't have noses
+      - id: Boop
+        interactString: booping-generic-success
+        messagePerceivedByOthers: booping-generic-success-others
+        emoteMessage: booping-generic-emote # SpL end
   - type: VentCrawler
   - type: Sprite
     drawdepth: SmallMobs
@@ -431,8 +443,8 @@
   - type: Edible
   - type: FlavorProfile
     flavors:
-    - horrible
-    - terrible
+    - crunchy # SpL
+    - bitter # SpL
     - chewy
   - type: Hunger
     baseDecayRate: 0.25
@@ -444,6 +456,8 @@
         reagents:
         - ReagentId: Slime
           Quantity: 5
+        - ReagentId: UncookedAnimalProteins # SpL
+          Quantity: 1
   - type: Butcherable
     spawned:
     - id: FoodMeatSlime
@@ -454,6 +468,8 @@
     tags:
     - Trash
     - VimPilot
+    - ReptilianFood # SpL
+    - AvianFood # SpL
   - type: Destructible
     thresholds:
     - trigger:
@@ -891,6 +907,8 @@
         reagents:
         - ReagentId: UncookedAnimalProteins
           Quantity: 1
+        - ReagentId: Slime # SpL
+          Quantity: 1
   - type: Butcherable
     spawned:
     - id: null # Should give nothing when you butcher it so we set the item id it needs to spawn to null
@@ -899,6 +917,8 @@
   - type: Tag
     tags:
     - Trash
+    - ReptilianFood # SpL
+    - AvianFood # SpL
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
@@ -916,6 +936,11 @@
       - !type:GibBehavior
         recursive: false
   - type: ZombieImmune
+  - type: Edible  # SpL
+  - type: FlavorProfile  # SpL
+    flavors:
+    - bitter
+    - bluecuracao
 
 - type: entity
   name: cow
@@ -1008,6 +1033,12 @@
   id: MobCrab
   description: A folk legend goes around that his claw snaps spacemen out of existence over distasteful remarks. Be polite and tolerant for your own safety.
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # crabs don't have noses
+      - id: Boop
+        interactString: booping-generic-success
+        messagePerceivedByOthers: booping-generic-success-others
+        emoteMessage: booping-generic-emote # SL/SpL end
   # Starlight START
   - type: MobThresholds
     thresholds:
@@ -2317,6 +2348,12 @@
   abstract: true
   description: Infiltrates your domain, spies on you, and somehow still a cool pet.
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # birds don't have noses
+      - id: Boop
+        interactString: booping-beak-success
+        messagePerceivedByOthers: booping-beak-success-others
+        emoteMessage: booping-beak-emote # SL/SpL end
   - type: MovementSpeedModifier
     baseWalkSpeed : 2.5
     baseSprintSpeed : 6
@@ -2403,6 +2440,12 @@
   id: MobPenguin
   description: Their lives are constant pain due to their inner-body knees.
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # birds don't have noses
+      - id: Boop
+        interactString: booping-beak-success
+        messagePerceivedByOthers: booping-beak-success-others
+        emoteMessage: booping-beak-emote # SL/SpL end
   - type: Sprite
     drawdepth: Mobs
     layers:
@@ -2506,8 +2549,10 @@
     angle: 0
     animation: WeaponArcBite
     damage:
-      groups:
-        Brute: 5
+      types: # SpL start
+        Piercing: 2
+        Blunt: 2
+        Slash: 2 # SpL end
   - type: Item
     size: Normal
     sprite: Mobs/Animals/grenadepenguin.rsi
@@ -2594,6 +2639,12 @@
   id: MobSpiderBase
   abstract: true
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # spiders don't have noses
+      - id: Boop
+        interactString: booping-generic-success
+        messagePerceivedByOthers: booping-generic-success-others
+        emoteMessage: booping-generic-emote # SL/SpL end
   # Starlight-start: Languages
   - type: LanguageKnowledge
     speaks:
@@ -2682,11 +2733,14 @@
     - Alive
     damageCap: 89
     damage:
-      types:
-        Poison: -0.07
-      groups:
-        Brute: -0.07
-        Burn: -0.07
+      types: # SpL start
+        Piercing: -0.03
+        Blunt: -0.03
+        Slash: -0.03
+        Heat: -0.02
+        Cold: -0.02
+        Shock: -0.02
+        Caustic: -0.02 # SpL end
 
 - type: entity
   parent: MobSpiderBase

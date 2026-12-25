@@ -16,6 +16,12 @@ public sealed partial class MindExaminableComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public MindState State = MindState.None;
+    
+    /// <summary> SpL addition
+    /// Hides seeing the mind status. Useful for disguised NPCs
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool HideExaminable = false; // SpL
 }
 
 /// <summary>
@@ -25,6 +31,7 @@ public sealed partial class MindExaminableComponent : Component
 public enum MindState : byte
 {
     None, // No text
+    Npc, // Starlight - Entity is AI controlled
     Dead, // Player is dead but still connected
     Catatonic, // Entity is alive but has no mind attached to it.
     SSD, // Player disconnected while alive

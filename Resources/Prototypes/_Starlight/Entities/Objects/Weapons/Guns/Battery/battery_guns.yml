@@ -142,7 +142,7 @@
     zeroVisible: true
   - type: PointLight
     enabled: false
-    mask: /Textures/Effects/LightMasks/cone.png
+    lightMask: ConeSingle
     autoRot: true
     radius: 6
     netsync: false
@@ -333,25 +333,29 @@
     heldPrefix: empty
   - type: BatteryAmmoProvider
     proto: DisablerBolt
-    fireCost: 80
+    fireCost: 50 # SpL
   - type: BatteryWeaponFireModes
     fireModes:
     - proto: DisablerBolt
-      fireCost: 125
+      fireCost: 50 # SpL
       magState: disable
       heldPrefix: disable
       pacifismAllowedMode: true # SpL
-    - proto: RedHeavyLaser # Does slightly more damage but costs more energy.
-      fireCost: 222
+    - proto: RedLaserBeam # SpL 
+      fireCost: 100 # SpL
       magState: energy
       heldPrefix: energy
-    - proto: DestroyBeam
-      fireCost: 1000
-      magState: destroy
-      heldPrefix: destroy
+    - proto: SniperBolt # SpL
+      fireCost: 400 # SpL
+      magState: stun # SpL
+      heldPrefix: stun # SpL 
+    - proto: EmpPulse # SpL
+      fireCost: 2400 # SpL
+      magState: destroy # SpL
+      heldPrefix: destroy # SpL
   - type: Battery
-    maxCharge: 2000
-    startingCharge: 2000
+    maxCharge: 2400 # SpL
+    startingCharge: 2400 # SpL
   - type: BatterySelfRecharger
     autoRechargeRate: 100
     autoRechargePauseTime: 20 # SpL
@@ -373,6 +377,7 @@
   - type: Item
     size: Ginormous
   - type: Clothing
+    sprite: _Starlight/Objects/Weapons/Guns/Battery/ion_rifle.rsi # SpL
     quickEquip: false
     slots:
     - Back
@@ -416,7 +421,13 @@
     shape:
     - 0, 0, 3, 1
   - type: Gun
-    fireRate: 0.8 # SpL
+    fireRate: 0.8 # SpL start
+  - type: Clothing
+    sprite: _Starlight/Objects/Weapons/Guns/Battery/ion_rifle.rsi 
+    quickEquip: false
+    slots:
+      - Back
+      - suitStorage # SpL end
   - type: BatterySelfRecharger
     autoRechargeRate: 40 #100sec+60Sec Pause
     autoRechargePauseTime: 60
@@ -452,6 +463,12 @@
   - type: Battery
     maxCharge: 1500 # ~2:30 minutes for recharge
     startingCharge: 1500
+  - type: Clothing # SpL start
+    sprite: _Starlight/Objects/Weapons/Guns/Battery/immolator.rsi 
+    quickEquip: false
+    slots:
+      - Back
+      - suitStorage # SpL end
   - type: BatteryAmmoProvider
     proto: IgnitionRedLaser
     fireCost: 15 # SpL- halved
@@ -675,7 +692,7 @@
   - type: Appearance
 
 - type: entity
-  parent: [ BaseWeaponBattery, BaseGunWieldable, BaseSecurityContraband ] # SpL- converted to sec conttra
+  parent: [ BaseWeaponBattery, BaseGunWieldable, BaseSecurityContraband ] # SpL- converted to sec contra
   id: WeaponEnergySniper
   name: MiS-61 LWAP energy sniper # SpL
   description: A high-powered energy sniper with a unique proprietary focusing array allowing rapid long-range delivery of extremely high power laser bolts. For use when negotiations have stalled, and you need a hostage taker dead at all costs. # SpL
@@ -690,10 +707,12 @@
       shader: unshaded
   - type: Item
     size: Ginormous
-  - type: Clothing
+  - type: Clothing # SpL start
+    sprite: _Starlight/Objects/Weapons/Guns/Battery/energy_sniper.rsi
     quickEquip: false
     slots:
-    - Back
+      - Back
+      - suitStorage # SpL end
   - type: Gun
     fireRate: 0.5
     soundGunshot:
@@ -948,7 +967,7 @@
     steps: 6
     zeroVisible: false
   - type: Gun
-    fireRate: 9 # SpL- double the speed double the fun
+    fireRate: 10 # SpL- double the speed double the fun + 1 because people aren't incentivised to take this thing
     selectedMode: FullAuto
     availableModes:
     - FullAuto

@@ -67,6 +67,12 @@
   parent: MobRobotic
   id: MobSiliconBase
   components:
+  - type: SocialInteractionReceiver # SL/SpL start
+    interactionOverrides: # silicons don't have noses
+    - id: Boop
+      interactString: booping-borg-success
+      messagePerceivedByOthers: booping-borg-success-others
+      emoteMessage: booping-borg-emote # SL/SpL end
   - type: NpcFactionMember
     factions:
     - SimpleNeutral
@@ -167,6 +173,7 @@
     interactSuccessSound:
       path: /Audio/Ambience/Objects/periodic_beep.ogg
   - type: Vocalizer
+    hideChat: true # SpL
   - type: DatasetVocalizer
     dataset: FirebotAd
 
@@ -183,6 +190,7 @@
       collection: BikeHorn
       params:
         variation: 0.125
+        volume: -4 # SpL
   - type: Sprite
     sprite: Mobs/Silicon/Bots/honkbot.rsi
     state: honkbot
@@ -322,6 +330,7 @@
       path: /Audio/Ambience/Objects/periodic_beep.ogg
   #region starlight
   - type: Vocalizer
+    hideChat: true # SpL
   - type: DatasetVocalizer
     dataset: CleanbotAds
   - type: WiresPanel
@@ -381,6 +390,7 @@
     interactSuccessSound:
       path: /Audio/Ambience/Objects/periodic_beep.ogg
   - type: Vocalizer
+    hideChat: true # SpL
   - type: DatasetVocalizer
     dataset: MedibotAds
   - type: Inventory
@@ -481,7 +491,7 @@
     enabled: false
     radius: 3.5
     softness: 2
-    mask: /Textures/Effects/LightMasks/cone.png
+    lightMask: ConeSingle
     autoRot: true
   - type: FootstepModifier
     footstepSoundCollection:

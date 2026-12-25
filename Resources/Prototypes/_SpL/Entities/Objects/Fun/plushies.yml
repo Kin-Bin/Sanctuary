@@ -396,7 +396,7 @@
       radius: 2
       energy: 2
       color: white
-      mask: /Textures/Effects/LightMasks/cone.png
+      lightMask: ConeSingle
       autoRot: true
       netsync: false
     - type: ToggleableVisuals
@@ -604,3 +604,53 @@
       state: icon
     - type: Item
       sprite: _SpL/Objects/Fun/Plushies/furlow_plushie.rsi
+
+- type: entity
+  parent: BaseFelionoidPlushie
+  id: PlushieRei
+  name: rei plushie
+  description: A plushie of an odd robot girl...
+  components:
+      - type: Sprite
+        sprite: _SpL/Objects/Fun/Plushies/rei_plushie.rsi 
+        state: icon
+      - type: Item
+        sprite: _SpL/Objects/Fun/Plushies/rei_plushie.rsi 
+      - type: ItemToggle
+        onUse: false
+        activated: true
+        verbToggleOn: plushie-voicebox-activate
+        verbToggleOff: plushie-voicebox-deactivate
+      - type: ComponentToggler
+        components:
+          - type: DatasetVocalizer
+            dataset: PlushiesRei
+      - type: Vocalizer
+        minVocalizeInterval: 120
+        maxVocalizeInterval: 240
+      - type: Extractable
+        juiceSolution:
+          reagents:
+            - ReagentId: Pilk
+              Quantity: 30
+      - type: LanguageSpeaker
+      - type: LanguageKnowledge
+        speaks:
+          - GalacticCommon
+          - Machine
+        understands:
+          - GalacticCommon
+          - Machine
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieArgocyte
+  name: leviathing plushie
+  description: The biggest bug in a swarm of rapidly-multiplying structure-eating parasites. Surprisingly, they're one of the lesser scourges on this galaxy. 
+  components:
+  - type: Sprite
+    sprite: _SpL/Objects/Fun/Plushies/leviathing_plushie.rsi
+    state: icon
+  - type: Item
+    sprite: _SpL/Objects/Fun/Plushies/leviathing_plushie.rsi
+  - type: MultiHandedItem

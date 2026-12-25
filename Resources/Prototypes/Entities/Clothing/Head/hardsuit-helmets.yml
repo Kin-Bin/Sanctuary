@@ -9,6 +9,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
   id: ClothingHeadHelmetHardsuitAtmos
+  categories: [ HideSpawnMenu ] # SpL
   name: atmos hardsuit helmet
   description: A special hardsuit helmet designed for working in low-pressure, high thermal environments.
   components:
@@ -101,6 +102,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
   id: ClothingHeadHelmetHardsuitEngineering
+  categories: [ HideSpawnMenu ] # SpL
   name: engineering hardsuit helmet
   description: An engineering hardsuit helmet designed for working in low-pressure, high radioactive environments.
   components:
@@ -188,6 +190,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitSpatio
+  categories: [ HideSpawnMenu ] # SpL
   name: spationaut hardsuit helmet
   description: A sturdy helmet designed for complex industrial operations in space.
   components:
@@ -273,6 +276,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitSalvage
+  categories: [ HideSpawnMenu ] # SpL
   name: salvage hardsuit helmet
   description: A special helmet designed for work in a hazardous, low pressure environment. Has reinforced plating for wildlife encounters and dual floodlights.
   components:
@@ -354,6 +358,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitGoliath
+  categories: [ HideSpawnMenu ] # SpL
   name: goliath hardsuit helmet
   description: A sturdy hardsuit helmet, infused with a goliath's hide and an eerie, unblinking eye cut from its mass.
   components:
@@ -439,8 +444,9 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitSecurity
+  categories: [ HideSpawnMenu ] # SpL
   name: security hardsuit helmet
-  description: Armored hardsuit helmet for security needs.
+  description: An armored hardsuit helmet for general security needs.
   components:
   - type: Sprite
     sprite: _Starlight/Clothing/Head/Hardsuits/security.rsi #Starlight
@@ -467,6 +473,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitBrigmedic
+  categories: [ HideSpawnMenu ] # SpL
   name: brigmedic hardsuit helmet
   description: The lightweight helmet of the brigmedic hardsuit. Protects against viruses, and clowns.
   components:
@@ -499,6 +506,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitWarden
+  categories: [ HideSpawnMenu ] # SpL
   name: warden's hardsuit helmet
   description: A modified riot helmet. Oddly comfortable.
   components:
@@ -523,6 +531,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitCap
+  categories: [ HideSpawnMenu ] # SpL
   name: captain's hardsuit helmet
   description: Special hardsuit helmet, made for the captain of the station.
   components:
@@ -544,6 +553,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ] # Starlight
   id: ClothingHeadHelmetHardsuitEngineeringWhite
+  categories: [ HideSpawnMenu ] # SpL
   name: chief engineer's hardsuit helmet
   description: Special hardsuit helmet, made for the chief engineer of the station.
   components:
@@ -633,6 +643,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
   id: ClothingHeadHelmetHardsuitMedical
+  categories: [ HideSpawnMenu ] # SpL
   name: chief medical officer's hardsuit helmet
   description: Lightweight medical hardsuit helmet that doesn't restrict your head movements.
   components:
@@ -654,6 +665,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
   id: ClothingHeadHelmetHardsuitRd
+  categories: [ HideSpawnMenu ] # SpL
   name: experimental research hardsuit helmet
   description: Lightweight hardsuit helmet that doesn't restrict your head movements.
   components:
@@ -675,6 +687,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitSecurityRed
+  categories: [ HideSpawnMenu ] # SpL
   name: head of security's hardsuit helmet
   description: Security hardsuit helmet with the latest top secret NT-HUD software. Belongs to the HoS.
   components:
@@ -701,7 +714,7 @@
   id: ClothingHeadHelmetHardsuitLuxury #DO NOT MAP - https://github.com/space-wizards/space-station-14/pull/19738#issuecomment-1703486738
   name: luxury mining hardsuit helmet
   description: A refurbished mining hardsuit helmet, fitted with satin cushioning and an extra (non-functioning) antenna, because you're that extra.
-  categories: [ DoNotMap ]
+  categories: [ DoNotMap, HideSpawnMenu ]
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/luxury.rsi
@@ -720,15 +733,16 @@
 #ANTAG HARDSUITS
 #Blood-red Hardsuit
 - type: entity
-  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
+  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # SpL
   id: ClothingHeadHelmetHardsuitSyndie
-  name: blood-red hardsuit helmet
-  description: A heavily armored helmet designed for work in special operations. Property of Gorlex Marauders.
+  categories: [ HideSpawnMenu ] # SpL
+  name: blood-red warsuit helmet # SpL
+  description: A heavily armored helmet designed for work in special operations, with the signature baleful visoring synonymous with an elite Syndicate operative. # SpL
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hardsuits/syndicate.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndicate.rsi # SpL
   - type: Clothing
-    sprite: Clothing/Head/Hardsuits/syndicate.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndicate.rsi # SpL
   - type: PointLight
     color: "#50ff50" # Starlight: Full color component, more white to identify colors easier
   - type: PressureProtection
@@ -748,15 +762,16 @@
 
 #Blood-red Medic Hardsuit
 - type: entity
-  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
+  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # SpL
   id: ClothingHeadHelmetHardsuitSyndieMedic
-  name: blood-red medic hardsuit helmet
-  description: An advanced red hardsuit helmet specifically designed for field medic operations.
+  categories: [ HideSpawnMenu ] # SpL
+  name: blood-red medic warsuit helmet # SpL
+  description: An advanced armored helmet specifically designed for the Syndicate operatives' field medical operations. # SpL
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hardsuits/syndiemedic.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndiemedic.rsi # SpL
   - type: Clothing
-    sprite: Clothing/Head/Hardsuits/syndiemedic.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndiemedic.rsi # SpL
   - type: PointLight
     color: "#50ffb6" # Starlight: Full color component, more white to identify colors easier
   - type: PressureProtection
@@ -777,15 +792,16 @@
 
 #Syndicate Elite Hardsuit
 - type: entity
-  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
+  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # SpL
   id: ClothingHeadHelmetHardsuitSyndieElite
-  name: syndicate elite helmet
-  description: An elite version of the blood-red hardsuit's helmet, with improved radiation resistance and fireproofing. Property of Gorlex Marauders.
+  categories: [ HideSpawnMenu ] # SpL
+  name: elite operative helmet # SpL
+  description: An elite version of the blood-red warsuit's helmet, with improved radiation resistance and fireproofing. # SpL
   components:
-  - type: Sprite
-    sprite: Clothing/Head/Hardsuits/syndieelite.rsi
+  - type: Sprite # SpL start
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndieelitealt.rsi # SpL
   - type: Clothing
-    sprite: Clothing/Head/Hardsuits/syndieelite.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndieelitealt.rsi # SpL
   - type: PointLight
     color: "#ff5050" # Starlight: Full color component, more white to identify colors easier
   - type: PressureProtection
@@ -810,15 +826,16 @@
 
 #Syndicate Commander Hardsuit
 - type: entity
-  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
+  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # SpL
   id: ClothingHeadHelmetHardsuitSyndieCommander
-  name: syndicate commander helmet
-  description: A bulked up version of the blood-red hardsuit's helmet, purpose-built for the commander of a syndicate operative squad. Has significantly improved armor for those deadly front-lines firefights.
+  categories: [ HideSpawnMenu ] # SpL
+  name: blood-red commander helmet # SpL
+  description: A bulked up version of the blood-red hardsuit's helmet, purpose-built for the commander of a syndicate operative squad. Has significantly improved armor for those deadly front-lines firefights. # SpL
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hardsuits/syndiecommander.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndiecommander.rsi # SpL
   - type: Clothing
-    sprite: Clothing/Head/Hardsuits/syndiecommander.rsi
+    sprite: _Goobstation/Clothing/Head/Hardsuits/syndiecommander.rsi # SpL
   - type: PointLight
     color: "#50ff50" # Starlight: Full color component, more white to identify colors easier
   - type: PressureProtection
@@ -838,9 +855,10 @@
 
 #Cybersun Juggernaut Hardsuit
 - type: entity
-  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
+  parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # SpL
   id: ClothingHeadHelmetHardsuitCybersun
-  name: cybersun juggernaut helmet
+  categories: [ HideSpawnMenu ] # SpL
+  name: CyberSun juggernaut helmet # SpL
   description: Made of compressed plastitanium, this helmet was designed in the Tau chromosphere facility.
   components:
   - type: Sprite
@@ -860,7 +878,7 @@
   - type: Tag
     tags:
     - CorgiWearable
-    - WhitelistChameleon
+    - BlacklistChameleon # SpL
   - type: PointLight # Starlight: Actually give jugsuit a light
     color: "#ff5050" # Starlight
 
@@ -868,6 +886,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ] # Starlight
   id: ClothingHeadHelmetHardsuitWizard
+  categories: [ HideSpawnMenu ] # SpL
   name: wizard hardsuit helmet
   description: A bizarre gem-encrusted helmet that radiates magical energies.
   components:
@@ -896,6 +915,7 @@
 - type: entity
   parent: ClothingHeadHardsuitBase
   id: ClothingHeadHelmetHardsuitLing
+  categories: [ HideSpawnMenu ] # SpL
   name: organic space helmet
   description: A spaceworthy biomass of pressure and temperature resistant tissue.
   components:
@@ -911,6 +931,7 @@
 - type: entity
   parent: ClothingHeadHardsuitBase
   id: ClothingHeadHelmetHardsuitPirateEVA
+  categories: [ HideSpawnMenu ] # SpL
   name: deep space EVA helmet
   suffix: Pirate
   description: A deep space EVA helmet, very heavy but provides good protection.
@@ -927,6 +948,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetHardsuitPirateCap
+  categories: [ HideSpawnMenu ] # SpL
   name: pirate captain's hardsuit helmet
   suffix: Pirate
   description: A special hardsuit helmet, made for the captain of a pirate ship.
@@ -978,8 +1000,9 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadLightParamsProfessional, ClothingHeadHelmetHardsuitSyndieCommander ] # Starlight
   id: ClothingHeadHelmetHardsuitERTLeader
-  name: ERT leader hardsuit helmet
-  description: A special hardsuit helmet worn by members of an emergency response team.
+  categories: [ HideSpawnMenu ] # SpL
+  name: ERT leader tacsuit helmet # SpL
+  description: A special hardsuit helmet worn by members of an Emergency Response Team. # SpL
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertleader.rsi
@@ -1004,8 +1027,9 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadLightParamsProfessional, ClothingHeadHelmetHardsuitSyndie ] # Starlight
   id: ClothingHeadHelmetHardsuitERTChaplain
-  name: ERT chaplain hardsuit helmet
-  description: A special hardsuit helmet worn by members of an emergency response team.
+  categories: [ HideSpawnMenu ] # SpL
+  name: ERT chaplain tacsuit helmet
+  description: A special hardsuit helmet worn by members of an Emergency Response Team. # SpL
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertchaplain.rsi
@@ -1013,6 +1037,7 @@
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertchaplain.rsi
   - type: PointLight
     color: "#ffffff"
+  - type: WizardClothes # SpL
 #Starlight
   - type: Tag
     tags:
@@ -1023,8 +1048,9 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadLightParamsProfessional, ClothingHeadHelmetHardsuitSyndie ] # Starlight
   id: ClothingHeadHelmetHardsuitERTEngineer
-  name: ERT engineer hardsuit helmet
-  description: A special hardsuit helmet worn by members of an emergency response team.
+  categories: [ HideSpawnMenu ] # SpL
+  name: ERT engineering tacsuit helmet # SpL
+  description: A special hardsuit helmet worn by members of an Emergency Response Team. # SpL
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertengineer.rsi
@@ -1051,8 +1077,9 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadLightParamsProfessional, ClothingHeadHelmetHardsuitSyndieElite ] # Starlight
   id: ClothingHeadHelmetHardsuitERTMedical
-  name: ERT medic hardsuit helmet
-  description: A special hardsuit helmet worn by members of an emergency response team.
+  categories: [ HideSpawnMenu ] # SpL
+  name: ERT medical tacsuit helmet # SpL
+  description: A special hardsuit helmet worn by members of an Emergency Response Team. # SpL
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertmedical.rsi
@@ -1070,8 +1097,9 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadLightParamsProfessional, ClothingHeadHelmetHardsuitSyndie ] # Starlight
   id: ClothingHeadHelmetHardsuitERTSecurity
-  name: ERT security hardsuit helmet
-  description: A special hardsuit helmet worn by members of an emergency response team.
+  categories: [ HideSpawnMenu ] # SpL
+  name: ERT security tacsuit helmet # SpL
+  description: A special hardsuit helmet worn by members of an Emergency Response Team. # SpL
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertsecurity.rsi
@@ -1098,8 +1126,9 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadLightParamsProfessional, ClothingHeadHelmetHardsuitSyndie ] # Starlight
   id: ClothingHeadHelmetHardsuitERTJanitor
-  name: ERT janitor hardsuit helmet
-  description: A special hardsuit helmet worn by members of an emergency response team.
+  categories: [ HideSpawnMenu ] # SpL
+  name: ERT janitorial tacsuit helmet
+  description: A special hardsuit helmet worn by members of an Emergency Response Team. # SpL
   components:
   - type: Sprite
     sprite: Clothing/Head/Hardsuits/ERThelmets/ertjanitor.rsi
@@ -1117,6 +1146,7 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ] # Starlight
   id: ClothingHeadHelmetCBURN
+  categories: [ HideSpawnMenu ] # SpL
   name: CBURN exosuit helmet
   description: A pressure resistant and fireproof hood worn by special cleanup units.
   components:
@@ -1178,11 +1208,15 @@
         Heat: 0.9
   - type: ZombificationResistance
     zombificationResistanceCoefficient: 0.25
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 #Deathsquad Hardsuit
 - type: entity
   parent: [ BaseCentcommContraband, ClothingHeadHardsuitBase ]
   id: ClothingHeadHelmetHardsuitDeathsquad
+  categories: [ HideSpawnMenu ] # SpL
   name: deathsquad hardsuit helmet
   description: A robust helmet for special operations.
   components:
@@ -1210,7 +1244,7 @@
 #Starlight
   - type: Tag
     tags:
-    - WhitelistChameleon
+    - BlacklistChameleon # SpL
     - CorgiWearable
 
 #MISC. HARDSUITS
@@ -1218,6 +1252,7 @@
 - type: entity
   parent: ClothingHeadHelmetHardsuitSecurity
   id: ClothingHeadHelmetHardsuitClown
+  categories: [ HideSpawnMenu ] # SpL
   name: clown hardsuit helmet
   description: A clown hardsuit helmet.
   components:
@@ -1233,6 +1268,7 @@
 - type: entity
   parent: ClothingHeadHelmetHardsuitSecurity
   id: ClothingHeadHelmetHardsuitMime
+  categories: [ HideSpawnMenu ] # SpL
   name: mime hardsuit helmet
   description: A mime hardsuit helmet.
   components:
@@ -1246,6 +1282,7 @@
 - type: entity
   parent: ClothingHeadHardsuitBase
   id: ClothingHeadHelmetHardsuitSanta
+  categories: [ HideSpawnMenu ] # SpL
   name: Santa's hardsuit helmet
   description: A festive-looking hardsuit helmet that provides the jolly gift-giver protection from low-pressure environments.
   components:
@@ -1262,6 +1299,7 @@
 - type: entity
   parent: ClothingHeadHardsuitBase
   id: ChangelingClothingHeadHelmetHardsuit
+  categories: [ HideSpawnMenu ] # SpL
   name: organic space helmet
   description: A spaceworthy biomass of pressure and temperature resistant tissue.
   suffix: Unremoveable
@@ -1282,3 +1320,6 @@
         Slash: 0.9
         Piercing: 0.95
         Heat: 0.85 # Starlight end
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL

@@ -219,7 +219,7 @@
       protectionTime: 5
 
 - type: entity
-  parent: [ClothingEyesBase, BaseCommandContraband]
+  parent: [ClothingEyesBase, BaseNanoTrasenContraband] # SpL- NT contra
   id: ClothingEyesNTRMonocle
   name: nanotrasen representative monocle
   description: A fancy monocle that also functions as a HUD to make sure no functionality is lost for style.
@@ -273,6 +273,9 @@
       modifiers:
         coefficients:
           Heat: 0.95
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseTSFContraband, ClothingHeadset]
@@ -297,3 +300,6 @@
     - type: RadioChime
       sound:
         path: /Audio/_Starlight/Effects/Radio/tsf.ogg
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL

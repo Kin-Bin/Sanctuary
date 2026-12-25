@@ -4,48 +4,80 @@
   parent:
   - ClothingShoesBootsCombat
   - ClothingShoesBootsSecFilled
+  components:
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsJackFilled
   parent:
   - ClothingShoesBootsJack
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsWinterSecFilled
   parent:
   - ClothingShoesBootsWinterSec
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsCowboyBlackFilled
   parent:
   - ClothingShoesBootsCowboyBlack
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsCowboyBrownFilled
   parent:
   - ClothingShoesBootsCowboyBrown
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsCowboyWhiteFilled
   parent:
   - ClothingShoesBootsCowboyWhite
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsCowboyFancyFilled
   parent:
   - ClothingShoesBootsCowboyFancy
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesHighheelBootsFilled
   parent:
   - ClothingShoesHighheelBoots
   - ClothingShoesBootsSecFilled
+  components:
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: ClothingShoesBootsMerc
@@ -56,6 +88,9 @@
     containers:
       item:
       - KukriKnife
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   id: ClothingShoesBootsSyndieFilled
@@ -66,6 +101,9 @@
     containers:
       item:
       - ThrowingKnife
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   id: SecureBriefings
@@ -78,10 +116,10 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: BriefDocumentRevs
+        # - id: BriefDocumentRevs # SpL- we don't run you
         - id: BriefDocumentLings
         - id: BriefDocumentBrightEyes
-        - id: BriefDocumentVampires
+        # - id: BriefDocumentVampires # SpL- I'll do this one later
         - id: BriefDocumentSyndicate
-        - id: BriefDocumentWizard
-        - id: BriefDocumentXorgs
+        # - id: BriefDocumentWizard # SpL- I don't like you.
+        # - id: BriefDocumentXorgs # SpL- not yet

@@ -95,9 +95,11 @@
     - FullAuto
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/gun_sentry.ogg
+    showExamineText: false # SpL
   - type: BallisticAmmoProvider
     proto: CartridgeCaselessRifle
     capacity: 500
+    showExamineText: false # SpL
 
 - type: entity
   parent: BaseWeaponTurret
@@ -121,9 +123,11 @@
     fireRate: 1.5
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/taser2.ogg
+    showExamineText: false # SpL
   - type: BatteryAmmoProvider
     proto: BulletEnergyTurretLaser
     fireCost: 100
+    showExamineText: false # SpL
   - type: Battery
     # Very important:
     # Disable networking to prevent the battery getting continuously dirtied every tick as it interacts with the power network.

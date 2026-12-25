@@ -114,7 +114,7 @@
   parent: ClothingOuterBaseToggleable
   id: ClothingOuterHoodieChaplain
   name: chaplain hoodie # Starlight
-  description: Black and strict Chaplai hoodie. # Starlight
+  description: A strict black chaplain hoodie. # SpL
   components:
   - type: Sprite
     sprite: Clothing/OuterClothing/Misc/chaplain_hoodie.rsi
@@ -203,7 +203,7 @@
   - type: Tag
     tags:
     - CorgiWearable
-    - WhitelistChameleon
+    - BlacklistChameleon # SpL
 
 - type: entity
   parent: ClothingOuterWizardBase
@@ -218,7 +218,7 @@
   - type: Tag
     tags:
     - CorgiWearable
-    - WhitelistChameleon
+    - BlacklistChameleon # SpL
 
 - type: entity
   parent: ClothingOuterWizardBase
@@ -233,7 +233,7 @@
   - type: Tag
     tags:
     - CorgiWearable
-    - WhitelistChameleon
+    - BlacklistChameleon # SpL
 
 - type: entity
   parent: ClothingOuterBase

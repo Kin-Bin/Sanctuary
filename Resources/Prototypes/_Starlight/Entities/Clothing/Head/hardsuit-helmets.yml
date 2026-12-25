@@ -99,6 +99,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate ]
   id: ClothingHeadHelmetBattlesuitClown
+  categories: [ HideSpawnMenu ] # SpL
   name: clown battlesuit helmet
   description: Armored battlesuit helmet for silly needs.
   components:
@@ -123,6 +124,7 @@
 - type: entity
   parent: ClothingHeadHardsuitBase
   id: ClothingHeadHelmetHardsuitMercenary
+  categories: [ HideSpawnMenu ] # SpL
   name: mercenary hardsuit helmet
   components:
     - type: Sprite
@@ -144,6 +146,7 @@
 - type: entity
   parent: ClothingHeadHardsuitBase
   id: ClothingHeadHelmetHardsuitSpaceHazard
+  categories: [ HideSpawnMenu ] # SpL
   name: space hazard helmet
   description: Keeps the cold sulfuric embrace of space out.
   components:
@@ -170,7 +173,8 @@
   parent: ClothingHeadHardsuitBase #[ ClothingHeadSuitWithLightBase ]
   id: ClothingHeadHelmetHardsuitInfiltration
   categories: [ HideSpawnMenu ]
-  name: syndicate infiltration hardsuit helmet
+  name: infiltration tacsuit helmet # SpL
+  description: A menacing looking helmet designed for maximum compatibility with tacsuit cloaking. Due to the prioritisation of stealth, it does not come with a light. # SpL
   components:
   - type: Sprite
     sprite: _Starlight/Clothing/Head/Hardsuits/infiltrationsyndie.rsi
@@ -198,6 +202,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, BaseSovietContraband, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsIntermediate]
   id: ClothingHeadHelmetHardsuitSovietMarine
+  categories: [ HideSpawnMenu ] # SpL
   name: SSF marine hardsuit helmet
   description: From the soviet dieselpunk world.
   components:
@@ -271,6 +276,7 @@
 - type: entity
   parent: [ ClothingHeadHelmetHardsuitSecurity, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ]
   id: ClothingHeadHelmetHardsuitSecurityExperimental
+  categories: [ HideSpawnMenu ] # SpL
   name: experimental security hardsuit helmet
   description: Heavily armored hardsuit helmet for security needs, now with lights!
   components:
@@ -296,6 +302,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsAdvanced ]
   id: ClothingHeadHelmetHardsuitSpatioLead
+  categories: [ HideSpawnMenu ] # SpL
   name: spationaut lead hardsuit helmet
   description: A sturdy decorated helmet designed for complex industrial operations in space.
   components:
@@ -377,6 +384,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsFloodlight ]
   id: ClothingHeadHelmetHardsuitAdvancedMining
+  categories: [ HideSpawnMenu ] # SpL
   name: advanced mining hardsuit helmet
   description: A specially designed helmet for mining operations.
   components:
@@ -459,6 +467,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitMining
+  categories: [ HideSpawnMenu ] # SpL
   name: mining hardsuit helmet
   description: A special helmet designed for work in a hazardous, low pressure environments encountered during space mining. Has dual floodlights.
   components:
@@ -533,6 +542,7 @@
 - type: entity
   parent: ClothingHeadHelmetHardsuitAtmos
   id: ClothingHeadHelmetHardsuitAtmosGolden
+  categories: [ HideSpawnMenu ] # SpL
   name: golden atmos hardsuit helmet
   description: A golden hardsuit that protects against hazardous, low pressure environments. Has thermal shielding. Use of expensive alloys have made it lighter than its non-golden counterpart.
   components:
@@ -573,6 +583,7 @@
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSF
+  categories: [ HideSpawnMenu ] # SpL
   name: nanotrasen special forces hardsuit helmet
   description: A robust helmet for special operations.
   components:
@@ -620,11 +631,15 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFPrimus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF primus helmet
   description: A robust helmet for special operations.
   components:
@@ -673,10 +688,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFSecundus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF secundus helmet
   description: A robust helmet for special operations.
   components:
@@ -725,10 +744,14 @@
         Heat: 0.70
         Radiation: 0.70
         Caustic: 0.70
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFTertius
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF tertius helmet
   description: A robust helmet for special operations.
   components:
@@ -778,10 +801,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFQuartus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF quartus helmet
   description: A robust helmet for special operations.
   components:
@@ -830,10 +857,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFQuintus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF quintus helmet
   description: A robust helmet for special operations.
   components:
@@ -882,10 +913,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFSextus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF sextus helmet
   description: A robust helmet for special operations.
   components:
@@ -900,6 +935,7 @@
       visible: false
       shader: unshaded
       map: [ "light" ]
+  - type: WizardClothes
   - type: HandheldLight
     addPrefix: false
   - type: ToggleableVisuals
@@ -936,10 +972,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFSeptimus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF septimus helmet
   description: A robust helmet for special operations.
   components:
@@ -988,10 +1028,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.70
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFOctavius
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF octavius helmet
   description: A robust helmet for special operations.
   components:
@@ -1040,10 +1084,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitNTSFNonus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF nonus helmet
   description: A robust helmet for special operations.
   components:
@@ -1092,10 +1140,14 @@
         Heat: 0.75
         Radiation: 0.75
         Caustic: 0.80
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase, ClothingHeadLightParamsProfessional ]
   id: ClothingHeadHelmetHardsuitDecimus
+  categories: [ HideSpawnMenu ] # SpL
   name: NTSF decimus helmet
   description: A robust helmet for special operations.
   components:
@@ -1144,11 +1196,15 @@
         Heat: 0.80
         Radiation: 0.80
         Caustic: 0.95
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 # TSF
 - type: entity
   parent: [BaseTSFContraband, ClothingHeadHardsuitBase]
   id: ClothingHeadHelmetHardsuitTSFMARSOC
+  categories: [ HideSpawnMenu ] # SpL
   name: MARSOC helmet
   description: A helmet worn by marines of the Trans-Solar Federation's Marine Special Operations Command. Armored, space ready, and fireproof.
   components:
@@ -1184,10 +1240,14 @@
         Piercing: 0.85
         Heat: 0.85
         Caustic: 0
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseTSFContraband, ClothingHeadHardsuitBase]
   id: ClothingHeadHelmetHardsuitTSFPhantom
+  categories: [ HideSpawnMenu ] # SpL
   name: Phantom helmet
   description: A helmet worn by marines of the Trans-Solar Federation's Marine special Operations Phantom. Armored, space ready and stealthy.
   components:
@@ -1223,11 +1283,15 @@
         Piercing: 0.75
         Heat: 0.75
         Caustic: 0
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 #Thanatos Helmet (Starlight version of Deathsquad)
 - type: entity
   parent: [ BaseNanoTrasenContraband, ClothingHeadHardsuitBase ]
   id: ClothingHeadHelmetHardsuitThanatos
+  categories: [ HideSpawnMenu ] # SpL
   name: Thanatos helmet
   description: A robust helmet for special operations.
   components:
@@ -1254,5 +1318,5 @@
         Caustic: 0.95
   - type: Tag
     tags:
-    - WhitelistChameleon
     - CorgiWearable
+    - BlacklistChameleon # SpL

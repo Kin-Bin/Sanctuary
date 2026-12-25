@@ -41,7 +41,7 @@
 
 #NTRep Hardsuit
 - type: entity
-  parent: [ClothingOuterHardsuitBase, BaseGrandTheftContraband]
+  parent: [ClothingOuterHardsuitBase, BaseNanoTrasenContraband] # SpL- NT contra
   id: ClothingOuterHardsuitNtrep
   name: nanotrasen representative hardsuit
   description: It used to be blue, but too many premium cigars turned it tobacco brown.
@@ -197,8 +197,8 @@
       BaseSyndicateContraband,
     ]
   id: ClothingOuterHardsuitInfiltration
-  name: syndicate infiltration hardsuit
-  description: The Syndicate's Special Operations' hardsuit of choice, this hardsuit, as well as durability, has been built with stealth in mind.
+  name: MI13 infiltration tacsuit # SpL
+  description: The Syndicate's armor of choice for covert operations, this tacsuit has been built with a powerful cloaking field that draws from a replaceable internal battery. Cloaking limits have rendered it less resistant than most warsuits, however. # SpL
   components:
     - type: Sprite
       sprite: _Starlight/Clothing/OuterClothing/Hardsuits/infiltrationsyndie.rsi
@@ -409,6 +409,8 @@
         - RequiredForLmgTag
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitSecurityExperimental
+    - type: Item
+      size: Ginormous # SpL
 
 #Spationaut Lead Hardsuit
 - type: entity
@@ -631,6 +633,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSF
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -679,6 +686,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFPrimus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -727,6 +739,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFSecundus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -788,6 +805,11 @@
       interfaces:
        enum.StorageUiKey.Key:
          type: StorageBoundUserInterface
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -836,6 +858,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFQuartus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -884,6 +911,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFQuintus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -909,6 +941,7 @@
       damageCoefficient: 0.0 # 100% stamina resistance
     - type: Pierceable
       level: Rock
+    - type: WizardClothes
     - type: Armor
       modifiers:
         coefficients:
@@ -932,6 +965,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFSextus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -980,6 +1018,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFSeptimus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -1028,6 +1071,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFOctavius
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase, BaseToggleClothing]
@@ -1083,6 +1131,7 @@
     - type: Tag
       tags:
       - Hardsuit
+      - BlacklistChameleon # SpL
     - type: FireProtection
       reduction: 0.8
     - type: StaminaResistance # do not add these to other equipment or mobs, we don't want to microbalance these everywhere
@@ -1110,8 +1159,11 @@
           volume: -30
           pitch: 0.7
           variation: 0.025
+    - type: Item
+      size: Ginormous # SpL
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitNTSFNonus
+    
 
 - type: entity
   parent: [BaseNanoTrasenContraband, ClothingOuterHardsuitBase]
@@ -1160,6 +1212,11 @@
           variation: 0.025
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitDecimus
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 # TSF
 - type: entity
@@ -1193,6 +1250,11 @@
           variation: 0.09
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitTSFMARSOC
+    - type: Item
+      size: Ginormous # SpL
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 - type: entity
   parent: [BaseTSFContraband, ClothingOuterHardsuitNTSF]
@@ -1218,8 +1280,13 @@
     - type: FootstepModifier
       footstepSoundCollection:
         collection: FootstepFloor
+    - type: Item
+      size: Ginormous # SpL
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitTSFPhantom
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL
 
 #Thanatos (Starlight version of Deathsquad with enhanced stats)
 - type: entity
@@ -1262,7 +1329,10 @@
     - type: HeldSpeedModifier
     - type: ToggleableClothing
       clothingPrototype: ClothingHeadHelmetHardsuitThanatos
+    - type: Item
+      size: Ginormous # SpL
     - type: Tag
       tags:
         - CorgiWearable
         - Hardsuit
+        - BlacklistChameleon # SpL

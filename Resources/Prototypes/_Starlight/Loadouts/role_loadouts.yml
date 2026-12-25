@@ -32,6 +32,7 @@
   - Pins
   - LuxuryPens
   - GroupSpeciesBreathTool
+  - NTCard # SpL
 
 
 - type: roleLoadout
@@ -45,7 +46,7 @@
   - MedicalBackpack
   - MedicalDoctorOuterClothing
   - MedicalShoes
-  - MedicalDoctorPDA
+  - SurgeonPDA # SpL
   - MedicalEyewear
   - SurvivalMedical
   - Trinkets
@@ -62,6 +63,7 @@
   - NanoTrasenRepresentativeJumpsuit
   - NanoTrasenRepresentativeEyewear
   - CommonBackpack
+  - PaperworkGloves
   - NanotrasenRepresentativeShoes
   - Trinkets
   - Scarves
@@ -69,6 +71,7 @@
   - NTRPens
   - Survival
   - GroupSpeciesBreathTool
+  - NTCard # SpL
 
 - type: roleLoadout
   id: JobIAA
@@ -76,6 +79,7 @@
   - LawyerNeck
   - LawyerJumpsuit
   - CommonBackpack
+  - PaperworkGloves
   - LawyerShoes
   - Trinkets
   - Scarves
@@ -83,18 +87,20 @@
   - LuxuryPens
   - Survival
   - GroupSpeciesBreathTool
+  - NTCard # SpL
 
 - type: roleLoadout
   id: JobBlueShield
+  canCustomizeName: true # SpL
   groups:
   - BlueShieldHead
+  - BlueShieldNeck
   - BlueShieldJumpsuit
   - BlueShieldBackpack
   - BlueShieldOuterclothing
   - BlueShieldBelt
   - InsulsCombat
   - BlueShieldShoes
-  - BlueShieldNeck
   - BlueShieldEyewear
   - BlueShieldPDA
   - Trinkets
@@ -103,6 +109,7 @@
   - Pens
   - SurvivalExtended # Starlight
   - GroupSpeciesBreathToolSecurity
+  - NTCard # SpL
 
 - type: roleLoadout
   id: JobMiningSpecialist
@@ -291,3 +298,4 @@
   - Pins
   - Pens
   - GroupSpeciesBreathTool
+  - NTCard # SpL

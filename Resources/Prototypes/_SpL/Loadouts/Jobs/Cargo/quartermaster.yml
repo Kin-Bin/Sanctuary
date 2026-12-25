@@ -1,0 +1,48 @@
+﻿# Inner
+- type: loadout
+  id: QMAgedSuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitQMAged
+
+- type: loadout
+  id: QMAgedSkirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtQMAged
+
+# Head
+- type: loadout
+  id: QuartermasterHat
+  equipment:
+    head: ClothingHeadHatQMCourier
+
+# Outer
+- type: loadout
+  id: LongcoatQM
+  equipment:
+    outerClothing: ClothingOuterCoatLongQM
+    
+- type: loadout
+  id: QuartermasterBomber
+  equipment:
+    outerClothing: ClothingOuterBomberQM
+
+# Neck
+- type: loadout
+  id: QMHalfCloak
+  equipment:
+    neck: ClothingNeckHalfCloakQM
+    
+- type: loadout
+  id: QMPauldron
+  equipment:
+    neck: ClothingNeckCloakQMPauldron
+    
+- type: loadout
+  id: QMFormalCloak
+  equipment:
+    neck: ClothingNeckCloakQMFormal
+    
+- type: loadout
+  id: QMAgedMantle
+  equipment:
+    neck: ClothingNeckCloakQMMantleAged

@@ -101,6 +101,11 @@
   - type: Tag
     tags:
     - WhitelistChameleon
+  - type: ShowHealthBars # SpL start- funny
+    damageContainers:
+      - Inorganic
+      - Silicon
+      - IPC # SpL end
 
 - type: entity
   parent: ClothingEyesBase
@@ -290,6 +295,9 @@
     sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
   - type: FlashImmunity
     blocksSpecialVision: false
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband]

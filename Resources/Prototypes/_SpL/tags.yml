@@ -16,6 +16,9 @@
   
 # nykaestra tags
 - type: Tag
+  id: BlacklistChameleon
+
+- type: Tag
   id: CartridgeCoilgun
   
 - type: Tag
@@ -42,3 +45,7 @@
 # bounty tags
 - type: Tag
   id: SpaceHeaterBoard
+  
+# whitelisting tags
+- type: Tag
+  id: PepperSpray

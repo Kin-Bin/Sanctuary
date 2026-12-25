@@ -5,6 +5,12 @@
   id: BaseMobShadekin
   abstract: true
   components:
+    - type: SocialInteractionReceiver # SpL start
+      interactionOverrides: # I'd be hard pressed to argue shadekin have noses
+      - id: Boop
+        interactString: booping-generic-success
+        messagePerceivedByOthers: booping-generic-success-others
+        emoteMessage: booping-generic-emote # SpL end
     - type: LanguageKnowledge
       speaks:
         - GalacticCommon
@@ -86,9 +92,14 @@
         - Alive
       damageCap: 20
       damage:
-        groups:
-          Brute: -0.07
-          Burn: -0.07
+        types: # SpL start
+          Piercing: -0.03
+          Blunt: -0.03
+          Slash: -0.03
+          Heat: -0.02
+          Cold: -0.02
+          Shock: -0.02
+          Caustic: -0.02 # SpL end
     - type: Deathgasp
       damageType: Cold # SpL
     - type: Destructible
@@ -118,6 +129,21 @@
                   max: 1
             - !type:BurnBodyBehavior {}
     - type: JobStatus # SpL- weird workaround that's apparently needed?
+    - type: DamageVisuals # SpL start
+      thresholds: [ 10, 20, 30, 50, 70, 100 ]
+      targetLayers:
+        - "enum.HumanoidVisualLayers.Chest"
+        - "enum.HumanoidVisualLayers.Head"
+        - "enum.HumanoidVisualLayers.LArm"
+        - "enum.HumanoidVisualLayers.LLeg"
+        - "enum.HumanoidVisualLayers.RArm"
+        - "enum.HumanoidVisualLayers.RLeg"
+      damageOverlayGroups:
+        Brute:
+          sprite: Mobs/Effects/brute_damage.rsi
+          color: "#222222" # black blood
+        Burn:
+          sprite: Mobs/Effects/burn_damage.rsi # SpL end
 
     # BaseMobSpeciesOrganic // Because we dont want respirator to be used.
     - type: Barotrauma

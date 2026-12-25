@@ -2,8 +2,8 @@
 - type: entity
   parent: [ BaseCentcommContraband, ClothingOuterEVASuitBase ]
   id: ClothingOuterSoftsuitCBURN
-  name: CBURN insulated EVA suit
-  description: A heavyweight, tough and padded EVA capable biosuit used for special cleanup operations.
+  name: SVS-57 CBURN insulated biosuit # SpL
+  description: A heavily armored, tough and padded EVA-capable biosuit used for special cleanup operations. # SpL
   components:
   - type: Sprite
     sprite: _Starlight/Clothing/OuterClothing/Hardsuits/cburn.rsi
@@ -45,6 +45,7 @@
   - type: Tag
     tags:
     - SuitEVA
+    - BlacklistChameleon # SpL
 
 - type: entity
   parent: [ClothingOuterEVASuitBase, BaseTSFContraband]
@@ -93,6 +94,7 @@
   - type: Tag
     tags:
     - SuitEVA
+    - BlacklistChameleon # SpL
 
 - type: entity
   parent: ClothingOuterArmorTSF
@@ -114,6 +116,9 @@
         Caustic: 0
   - type: ExplosionResistance
     damageCoefficient: 0.2
+  - type: Tag
+    tags:
+      - BlacklistChameleon # SpL
 
 #Wizard "Robes"
 - type: entity
@@ -144,4 +149,4 @@
     tags:
     - CorgiWearable
     - Hardsuit
-    - WhitelistChameleon
+    - BlacklistChameleon # SpL

@@ -2,7 +2,7 @@
   id: BorgChassisSelectable
   parent: BaseBorgChassisNT
   components:
-  - type: TextToSpeech
+  # - type: TextToSpeech # SpL
   - type: Sprite
     layers:
     - state: borg
@@ -100,7 +100,7 @@
   name: syndicate assault cyborg
   description: A lean, mean killing machine with access to a variety of deadly modules.
   components:
-    - type: TextToSpeech
+    # - type: TextToSpeech # SpL
     - type: Sprite
       sprite: Mobs/Silicon/Chassis/synd_sec.rsi
       layers:
@@ -127,6 +127,42 @@
       interactFailureString: petting-failure-syndicate-cyborg
       interactSuccessSound:
         path: /Audio/Ambience/Objects/periodic_beep.ogg
+    - type: MobThresholds
+      thresholds: #SpL: There's no reason the assault cyborg should crumple like wet paper with the default thresholds.
+        0: Alive
+        180: Critical
+        300: Dead
+      stateAlertDict:
+        Alive: BorgHealth
+        Critical: BorgCrit
+        Dead: BorgDead
+      showOverlays: false
+      allowRevives: true
+    - type: Destructible
+      thresholds:
+        - trigger:
+            !type:DamageTrigger
+            damage: 160
+          behaviors:
+            - !type:PlaySoundBehavior
+              sound:
+                path: /Audio/Machines/warning_buzzer.ogg
+                params:
+                  volume: 5
+        - trigger:
+            !type:DamageTrigger
+            damage: 500
+          behaviors:
+            - !type:PlaySoundBehavior
+              sound:
+                collection: MetalBreak
+            - !type:EmptyContainersBehaviour
+              containers:
+                - borg_brain
+                - borg_module
+                - cell_slot
+            - !type:DoActsBehavior
+              acts: [ "Destruction" ]
 
 - type: entity
   id: BorgChassisSyndicateMedical
@@ -134,7 +170,7 @@
   name: syndicate medical cyborg
   description: A combat medical cyborg. Has limited offensive potential, but makes more than up for it with its support capabilities.
   components:
-    - type: TextToSpeech
+    # - type: TextToSpeech # SpL
     - type: Sprite
       sprite: Mobs/Silicon/Chassis/synd_medical.rsi
       layers:
@@ -187,7 +223,7 @@
   name: syndicate saboteur cyborg
   description: A streamlined engineering cyborg, equipped with covert modules. Its chameleon projector lets it disguise itself as a NanoTrasen cyborg.
   components:
-    - type: TextToSpeech
+    # - type: TextToSpeech # SpL
     - type: Sprite
       sprite: Mobs/Silicon/Chassis/synd_eng.rsi
       layers:

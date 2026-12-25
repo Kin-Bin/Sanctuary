@@ -32,11 +32,11 @@
     back: ClothingBackpackDuffelCBURNCleanup # SpL
     mask: ClothingMaskGasCBURN # SpL
     eyes: ClothingEyesGlassesCentComm
-    ears: ClothingHeadsetCentCom #Starlight
+    ears: ClothingHeadsetAltERTLeader #SpL
     gloves: ClothingHandsGlovesCombat
     outerClothing: ClothingOuterSoftsuitCBURN #Starlight
     shoes: ClothingShoesBootsMagERTFilled # SpL
-    id: CBURNPDA
+    id: CBURNAltPDA # SpL
     pocket1: WeaponPulsePistol # SpL
     pocket2: ToolDebug # SpL
     belt: ClothingBeltMilitaryWebbingERTFilledCBURN # SpL

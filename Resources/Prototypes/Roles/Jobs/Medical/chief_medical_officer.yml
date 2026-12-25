@@ -44,10 +44,10 @@
   equipment:
     id: CMOPDA
     ears: ClothingHeadsetCMO
-    belt: ClothingBeltMedicalFilled
+    belt: ClothingBeltCMOFilled # SpL
   storage:
     back:
-    - Flash
+    - PepperSpray # SpL
 
 - type: chameleonOutfit
   id: ChiefMedicalOfficerChameleonOutfit

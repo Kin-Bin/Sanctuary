@@ -1,4 +1,22 @@
-﻿- type: loadout
+﻿# Hats
+- type: loadout
+  id: DetectiveBeret
+  equipment:
+    head: ClothingHeadHatBeretDetective
+
+# Outer
+- type: loadout
+  id: LongcoatDetective
+  equipment:
+    outerClothing: ClothingOuterCoatLongDetective
+    
+- type: loadout
+  id: DetectiveWinter
+  equipment:
+    outerClothing: ClothingOuterWinterDetective
+
+# Sidearm options
+- type: loadout
   id: DetectiveInspector
   dummyEntity: WeaponRevolverInspector
   equipment:
@@ -9,3 +27,9 @@
   dummyEntity: WeaponPistolStechkinDetective
   equipment:
     belt: ClothingBeltHolsterFilledStechkin
+    
+- type: loadout
+  id: DetectiveMauser
+  dummyEntity: WeaponPistolMauser
+  equipment:
+    belt: ClothingBeltHolsterFilledMauser

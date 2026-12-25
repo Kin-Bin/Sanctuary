@@ -258,6 +258,9 @@
   loadouts:
   - RoboticistWeldingGoggles
   - RoboticistDiagnosticsHud
+  - RoboticistDiagnosticsGlasses # SpL
+  - RoboticistDiagnosticsVisor # SpL
+  - GlassesJensen # SpL
 
 - type: loadoutGroup
   id: RoboticistBackpack
@@ -312,6 +315,8 @@
   loadouts:
   - MagistrateJumpsuit
   - MagistrateJumpskirt
+  - MagiFormalSuit # SpL
+  - MagiFormalSkirt # SpL
 
 - type: loadoutGroup
   id: MagistrateOuterclothing
@@ -354,6 +359,7 @@
   loadouts:
   - MagistrateWhiteGloves
   - MagistrateBlackGloves
+  - MagistratePaperworkGloves
 
 - type: loadoutGroup
   id: BlueShieldHead
@@ -363,6 +369,8 @@
   loadouts:
   - BlueShieldBeret
   - BlueShieldBountyHat
+  - BlueshieldCap # SpL
+  - BlueshieldUshanka # SpL
 
 - type: loadoutGroup
   id: BlueShieldBackpack
@@ -395,6 +403,7 @@
   - BlueShieldVest
   - BlueShieldCoat
   - BlueShieldWindbreaker # SpL
+  - BlueShieldWinterCoat # SpL
 
 - type: loadoutGroup
   id: BlueShieldBelt
@@ -423,6 +432,7 @@
   - BlueShieldFormalCloak
   - BlueShieldEliteCloak
   - BlueShieldPoncho
+  - BlueshieldMantle # SpL
 
 - type: loadoutGroup
   id: BlueShieldEyewear
@@ -433,6 +443,7 @@
   - BlueShieldGlasses
   - BlueShieldHud
   - BlueShieldEyePatchHud
+  - VisorBlueshield # SpL
 
 - type: loadoutGroup
   id: SecurityNonLethalWeapon
@@ -448,7 +459,7 @@
   - SecurityMk58
   - SecurityPistolEnforcer
   - SecurityRevolverDispatcher
-  - SecurityPistolMauser # SpL
+  - SecurityPistolM1911 # SpL
   - SecurityMk58Gold
 
 # Assorted Boots
@@ -667,6 +678,8 @@
   loadouts:
     - SalvageLeadJumpsuit
     - SalvageLeadJumpskirt
+    - SalvageLeadFormalJumpsuit # SpL
+    - SalvageLeadFormalJumpskirt # SpL
 
 - type: loadoutGroup
   id: SalvageLeadNeck
@@ -674,6 +687,7 @@
   loadouts:
     - SalvageLeaderMantle
     - SalvageVeteranMantle
+    - SalvLeadHalfCloak # SpL
 
 - type: loadoutGroup
   id: SalvageLeadPDA
@@ -1016,6 +1030,7 @@
     - BrighteyeOldMantle
     - BrighteyeGoliathCloak
     - BrighteyeCloakVoid
+    - BrighteyeCloakTorn # SpL
 
 - type: loadoutGroup
   id: BrighteyeShoes
@@ -1058,6 +1073,7 @@
   - LaceupShoes
   - Heels
   - LeatherShoes
+  - HighHeelBootsFilled # SpL
 
 - type: loadoutGroup
   id: NanotrasenCareerTrainerEyewear
@@ -1079,6 +1095,7 @@
   minLimit: 0
   loadouts:
   - ClothingNeckWarden
+  - WardenHalfCloak # SpL
 
 - type: loadoutGroup
   id: SecurityGloves
@@ -1089,3 +1106,13 @@
   - SecGloves
   - SecGlovesFingerless
   - SecMittens
+
+# for paperwork related roles, Magi, IAA, and NTR
+- type: loadoutGroup
+  id: PaperworkGloves
+  name: loadout-group-gloves-paperwork
+  defaultSelected: 1
+  loadouts:
+  - MagistrateWhiteGloves
+  - MagistrateBlackGloves
+  - HopGloves

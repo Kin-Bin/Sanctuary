@@ -1,0 +1,15 @@
+﻿- type: utilityQuery
+  id: NearbyGunTargetsNoMercy
+  query:
+    - !type:NearbyHostilesQuery
+  considerations:
+    - !type:TargetIsDeadCon
+      curve: !type:InverseBoolCurve
+    - !type:TargetHealthCon
+      curve: !type:PresetCurve
+        preset: TargetHealth
+    - !type:TargetInLOSCon
+      curve: !type:BoolCurve
+    - !type:TargetDistanceCon
+      curve: !type:PresetCurve
+        preset: TargetDistance

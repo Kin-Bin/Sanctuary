@@ -1,0 +1,363 @@
+﻿## aura base
+- type: entity
+  abstract: true
+  id: BaseAuraCloak
+  components:
+    - type: Appearance
+    - type: Foldable
+      canFoldInsideContainer: true
+      unfoldVerbText: fold-unaura-verb
+      foldVerbText: fold-aura-verb
+    - type: FoldableClothing
+      foldedEquippedPrefix: aura
+      foldedHeldPrefix: aura
+    - type: Sprite
+      layers:
+        - state: icon
+          map: [ "unfoldedLayer" ]
+        - state: icon-aura
+          map: [ "foldedLayer" ]
+          visible: false
+  
+## general cloaks
+- type: entity
+  parent: [ ClothingNeckBase ]
+  id: ClothingNeckCloakTorn
+  name: torn cloak
+  description: This cloak has seen better days.
+  components:
+    - type: Sprite
+      sprite: _Starlight/Clothing/Neck/Cloaks/torn_cape.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+## half cloaks
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckHalfCloakBullfighter
+  name: matador's half cloak
+  description: Aquí, aquí! Torero!
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/matador.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+      
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckHalfCloakCCReplica
+  name: replica central command half cloak
+  description: It's missing the logo.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/replica.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseCommandContraband ]
+  id: ClothingNeckHalfCloakCap
+  name: captain's half cloak
+  description: A light unencumbering half cloak in the captain's colors, with a thin gold trim.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/cap.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseCommandContraband ]
+  id: ClothingNeckHalfCloakHos
+  name: head of security's half cloak
+  description: A light unencumbering half cloak in edgy black, with a thin gold trim. The red underside is seldom seen.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/hos.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseCommandContraband ]
+  id: ClothingNeckHalfCloakQM
+  name: quartermaster's half cloak
+  description: A light unencumbering half cloak in logistical brown, with a thin silver trim.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/qm.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseSecurityContraband ]
+  id: ClothingNeckHalfCloakWarden
+  name: warden's half cloak
+  description: A light unencumbering half cloak in matador red, with silver embroidering. Makes you feel like aggravating the prisoners for fun.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/ward.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseSalvageContraband ]
+  id: ClothingNeckHalfCloakSalvLead
+  name: salvage lead's half cloak
+  description: A light unencumbering half cloak in royal purple, with a thin gold trim. Designed to stay out of the way when fighting.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/salvlead.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+      
+## centcomm shit
+- type: entity
+  parent: [ ClothingNeckBase, BaseCentcommContraband ]
+  id: ClothingNeckHalfCloakCC
+  name: central command half cloak
+  description: A light unencumbering half cloak in Central Command's colors, with a thin gold trim.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/cc.rsi
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseCentcommContraband ]
+  id: ClothingNeckCloakCentcommTorn
+  name: central command torn cloak
+  description: The damage tells tales of days long gone by.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/cctorn.rsi
+
+## syndie shit
+- type: entity
+  parent: [ ClothingNeckBase, BaseSyndicateContraband ] # other clothing is minor but this is a symbol
+  id: ClothingNeckHalfCloakSyndicate
+  name: blood-trimmed half cloak
+  description: A light unencumbering half cloak in black and red. Designed to stay out of the way when fighting.
+  components:
+    - type: Sprite
+      sprite: _SpL/Clothing/Neck/Cloaks/syndicate.rsi
+    - type: PointLight
+      radius: 2
+      energy: 2
+      color: "#DE3A3A"
+
+# Goob and DV stuff
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCloakLarper
+  name: larper cape
+  description: A kickass cape that you really shouldn't wear.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/helldiver.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCloakWitch
+  name: witch cloak
+  description: Makes you feel like the time is right.
+  components:
+    - type: Sprite
+      sprite: DeltaV/Clothing/Neck/Cloaks/witchcloak.rsi
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakCapAged
+  name: aged captain's cloak
+  description: A well-worn cloak in faded blue. Despite its age, the gold trim shines brighter than ever.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/cap.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband, BaseAuraCloak]
+  id: ClothingNeckCloakCaptainAura
+  name: veteran captain's cloak
+  description: Nothing more needs be said. Glory to NanoTrasen.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/Veterancap.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakCMOAged
+  name: aged chief medical officer's cloak
+  description: A well-worn cloak in faded teal. Despite its age, the green cross remains polished and unwavering.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/cmo.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakCEAged
+  name: aged chief engineer's cloak
+  description: A well-worn cloak in faded green. Despite its age, the technoweave continues to glow defiantly.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/greence.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakCEFormal
+  name: chief engineer's formal cloak
+  description: A stylish white cloak with plentiful gold trim. Excess guarantees exceptionalism.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/whitece.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakHoPAged
+  name: aged head of personnel's cloak
+  description: A well-worn cloak in faded blue. Despite its age, the golden buttons still glisten in the light.
+  components:
+    - type: Sprite
+      sprite: DeltaV/Clothing/Neck/Cloaks/hop.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakQMFormal
+  name: quartermaster's formal cloak
+  description: A stylish brown cloak which trades out the hi-vis for real golden trim. This thing is worth a fortune.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/qm.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+      
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakRDAged
+  name: aged research director's cloak 
+  description: A well-worn cloak in faded purple. Despite its age, it retains a spotless white trim.
+  components:
+    - type: Sprite
+      sprite: DeltaV/Clothing/Neck/Cloaks/mystacloak.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakRDFormal
+  name: research director's formal cloak
+  description: A stylish purple cloak which inverts the colors of the standard RD cloak. That's a lot of progress.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/rd.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCommandContraband]
+  id: ClothingNeckCloakHoSAged
+  name: aged head of security's cloak
+  description: A well-worn cloak in faded black. Despite its age, it remains pristine and uncreased.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/hos.rsi
+    - type: StealTarget
+      stealGroup: HeadCloak
+    - type: Tag
+      tags:
+        - ClothMade
+        - Recyclable
+        - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: ClothingNeckCloakDirectorCentComm
+  name: CentComm director's greatmantle
+  suffix: DO NOT USE
+  description: Glory to Central Command.
+  components:
+    - type: Sprite
+      sprite: _Goobstation/Clothing/Neck/Cloaks/cchighcommand.rsi
+    - type: Tag
+      tags:
+        - BlacklistChameleon # SpL

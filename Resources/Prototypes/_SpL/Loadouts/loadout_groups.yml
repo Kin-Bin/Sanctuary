@@ -1,11 +1,38 @@
 ﻿- type: loadoutGroup
-  id: HeadofSecuritySidearm
-  name: loadout-group-hos-sidearm
+  id: NTCard
+  name: loadout-group-nt-card
+  hidden: true
+  minLimit: 1
+  defaultSelected: 1
   maxLimit: 1
   loadouts:
-    - HOSSP8AR
-    - HOSDeckard
-    - HOSPistolM1911
+    - NTBusinessCard
+
+- type: loadoutGroup
+  id: ChiefMedicalOfficerEyewear
+  name: loadout-group-cmo-eyewear
+  minLimit: 0
+  defaultSelected: 1
+  maxLimit: 1
+  loadouts:
+    - CMOMedChemHUD
+    - CMOMedChemGlasses
+    - CMOMedChemVisor
+    - MedicalHud
+    - MedicalEyePatchHud
+    - MedicalGlassesPrescription
+
+- type: loadoutGroup
+  id: HeadofSecuritySidearm
+  name: loadout-group-hos-sidearm
+  hidden: true
+  minLimit: 1
+  defaultSelected: 1
+  maxLimit: 1
+  loadouts:
+    - HOSPistolDeagle
+  #  - HOSSP8AR
+  #  - HOSDeckard # SpL- people aren't gonna wanna take the other two when they can take the fucking DEAGLE.
   
 - type: loadoutGroup
   id: DetectiveSidearm
@@ -15,6 +42,7 @@
   loadouts:
     - DetectiveInspector
     - DetectiveStechkin
+    - DetectiveMauser
   
 - type: loadoutGroup
   id: JackbootsFilled
@@ -36,6 +64,16 @@
   loadouts:
     - InsulsCombatNoLock
 
+- type: loadoutGroup
+  id: SurgeonPDA
+  name: loadout-group-surgeon-pda
+  hidden: true
+  minLimit: 1
+  defaultSelected: 1
+  maxLimit: 1
+  loadouts:
+    - SurgeonPDA
+
 ## CentComm
 - type: loadoutGroup
   id: CentCommHead
@@ -48,6 +86,7 @@
     - CentCommHat
     - CentCommBeret
     - CentCommSheriffHat
+    - CentCommCavalier
 
 - type: loadoutGroup
   id: CentCommJumpsuit
@@ -60,6 +99,9 @@
     - CentCommSuitskirt
     - CentCommTurtleneck
     - CentCommPencilSkirt
+    - CentCommPencilSkirtLong
+    - CentCommOfficerSuitBlack
+    - CentCommOfficerSkirtBlack
     - CentCommFormalSuit
     - CentCommFormalSkirt
     - CentCommFormalCAD
@@ -72,6 +114,7 @@
     - CentCommFormalCSD
     - CentCommFormalCSOD
     - CentCommAgentJumpsuit
+    - CentCommAgentJumpskirt
     - CentCommCSODSuit
     - CentCommCSODSkirt
     - CentCommOfficerSuit
@@ -88,7 +131,10 @@
     - CentCommWebVest
     - CentCommWinterCoat
     - CentCommArmoredWinterCoat
-    - CentCommHardsuit
+    - CentCommLongcoat
+    # - CentCommHardsuit
+    - CentCommDecadentRobe
+    - CentCommBomber
 
 - type: loadoutGroup
   id: CentCommBelt
@@ -154,13 +200,19 @@
   loadouts:
     - CentCommScarf
     - CentCommCloak
+    - CentCommMantle
     - CentCommPoncho
     - CentCommCloakBoat
+    - CentCommHalfCloak
+    - CentCommTornCloak
     - CentCommShawl
     - CentCommShawlCMD
     - CentCommMantleCED
-    - CentCommMantleCRD
+    - CentCommMantleCEsD
+    - CentCommMantleCLD
     - CentCommMantleCMD
+    - CentCommMantleCRD
+    - CentCommMantleCSD
     - CentCommMantleERT
     - CentCommCloakCSOD
 
@@ -198,6 +250,7 @@
     - CentCommHeavyPistol
     - CentCommVibrocutter
     - CentCommHypoPocket
+    - CentCommEnergySword
     - CentCommGrimoire
   
 ## NTNC
@@ -209,6 +262,7 @@
   maxLimit: 1
   loadouts:
     - NTNCHelmet
+    - NTNCBeret
     - NTNCHat
     - NTNCHatGrey
     - NTNCHatEnsign
