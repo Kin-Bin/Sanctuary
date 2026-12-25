@@ -1,0 +1,42 @@
+- type: microwaveMealRecipe
+  id: RecipeSafeCubanCarp
+  name: Carefully-prepared cuban carp recipe
+  result: SafeCubanCarp
+  deviceType: Oven
+  time: 15
+  group: Other
+  reagents:
+    HorseradishSauce: 5
+  solids:
+    FoodDough: 1
+    FoodCheeseSlice: 2
+    FoodChiliPepper: 2
+    FoodMeatFish: 2
+
+- type: flavor
+  id: horseradish
+  flavorType: Complex
+  description: horseradish.
+
+- type: entity
+  parent: FoodMealCubancarp
+  id: SafeCubanCarp
+  name: Carefully-prepared cuban carp
+  description: A classic spicy sandwich, prepared with the utmost care to be (relatively) safe to eat. Now with horseradish for double the spicy!
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 55
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 40
+        - ReagentId: Vitamin
+          Quantity: 5
+        - ReagentId: CapsaicinOil
+          Quantity: 8
+  - type: FlavorProfile
+    flavors:
+      - fishy
+      - batter
+      - horseradish
